@@ -1,0 +1,30 @@
+TMDb Co-Actor Network Analysis
+========================================
+
+Total Nodes: 1312
+Total Edges: 1983
+Network Density: 0.0023
+
+Maximum Degree: 46
+
+Top 20 Nodes by Degree:
+ 1. Ice-T (ID: 21411): 46 connections
+ 2. Dolph Lundgren (ID: 16644): 44 connections
+ 3. Jeff Fahey (ID: 20495): 44 connections
+ 4. Ernie Hudson (ID: 8874): 42 connections
+ 5. William H. Macy (ID: 3905): 40 connections
+ 6. Ed Asner (ID: 68812): 39 connections
+ 7. Samuel L. Jackson (ID: 2231): 39 connections
+ 8. Rob Szatkowski (ID: 569165): 37 connections
+ 9. Rosanna Arquette (ID: 2165): 37 connections
+10. Joe Pantoliano (ID: 532): 36 connections
+11. Julianne Moore (ID: 1231): 36 connections
+12. Al Pacino (ID: 1158): 35 connections
+13. Salma Hayek Pinault (ID: 3136): 35 connections
+14. Thomas Jane (ID: 11155): 34 connections
+15. Mary-Louise Parker (ID: 18248): 34 connections
+16. Robert Carradine (ID: 62036): 34 connections
+17. Dennis Haysbert (ID: 352): 32 connections
+18. Ethan Hawke (ID: 569): 32 connections
+19. Helen Mirren (ID: 15735): 31 connections
+20. Stephen Rea (ID: 9029): 31 connections
