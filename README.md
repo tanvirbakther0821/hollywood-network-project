@@ -1,10 +1,10 @@
-# 🎬 Hollywood Network Project
+# Hollywood Network Project
 
 A network analysis and gaming platform for exploring actor collaborations using TMDb data.
 
-## 🎯 Project Features
+## Project Features
 
-### ✅ Current Features
+###  Current Features
 - **Six Degrees Game**: Find shortest path between any two actors
 - **Network Visualization**: Interactive graphs of actor collaborations  
 - **TMDb Data Collection**: Automated actor/movie data gathering
@@ -16,7 +16,7 @@ A network analysis and gaming platform for exploring actor collaborations using 
 - Advanced game modes
 - Predictive analytics
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Install Dependencies
 ```bash
